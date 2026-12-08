@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.davidlixf/crossnow-website",
+  "title": "CrossNow Website",
+  "description": "踏雪科技 CrossNow 官网的 MCP server：以工具调用获取产品信息（中英双语）。Tools: get_company_info, list_products, get_product, list_pages. Bilingual (zh/en) product knowledge for the CrossNow pharma AI CRM and agent suite, including the Croport governed ask-data engine.",
+  "repository": {
+    "url": "https://github.com/Davidlixf/crossnow-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.crossnow.cn/mcp/"
+    }
+  ]
+}
